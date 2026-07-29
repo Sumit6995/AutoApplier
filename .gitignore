@@ -1,0 +1,52 @@
+# Local tooling / runtime
+tools/
+*.db
+backend/job_agent.db
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Uploads & generated
+uploads/
+*.pdf
+!docs/**
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Docker
+docker/data/
+
+# Logs
+*.log
+logs/
+
+# Playwright
+playwright-report/
+test-results/
+.playwright/
